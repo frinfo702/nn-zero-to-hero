@@ -7,7 +7,10 @@ authors = [
     { name = "Kenichiro Goto", email = "kenichiro3114@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+]
 
 [project.scripts]
 nn-zero-to-hero = "nn_zero_to_hero:main"
@@ -18,5 +21,8 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "graphviz>=0.21",
+    "ipython>=9.18.0",
     "jupyterlab>=4.6.5",
+    "ruff>=0.17.5",
 ]
